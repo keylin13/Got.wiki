@@ -10,7 +10,7 @@
 
 **Primer Semestre 2020.**
 
-**Proyecto II – Spirit Tower.**
+**Proyecto III – Got**
 
 
 **Estudiantes:**
